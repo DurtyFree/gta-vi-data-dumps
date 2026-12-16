@@ -86,6 +86,10 @@ The same kind of collection exists for the other games:
 | **[GTA V data dumps](https://github.com/DurtyFree/gta-v-data-dumps)** | Vehicles, peds, weapons, objects and much more for Grand Theft Auto V |
 | **[RDR 3 data dumps (Red Dead Redemption 2)](https://github.com/DurtyFree/rdr-3-data-dumps)** | Data sets for Red Dead Redemption 2 |
 
+## Following the GTA VI modding scene
+
+Curious which GTA VI multiplayer mods, co-op mods, script hooks, modding frameworks and tools exist, and which of them are still alive? **[Awesome GTA 6 Multiplayer & Modding](https://github.com/DurtyFree/awesome-gta6-multiplayer-modding)** tracks them with status, development maturity, activity dates and star and community trends. It is an observation list, not a recommendation.
+
 ## More from Pleb Masters
 
 <table>
